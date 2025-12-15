@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<%- include("./partials/head.ejs", { title: '404 - Page Not Found' }) %>
+
+<body>
+    <%- include("./partials/nav.ejs") %>
+
+    <div class="not-found content">
+        <div class="error-container">
+            <h1>404</h1>
+            <h2>Page Not Found</h2>
+            <p>Oops! The page you are looking for might have been removed, had its name changed, or is temporarily unavailable.</p>
+            
+            <!-- Provide helpful links to guide the user back into the site -->
+            <div class="actions">
+                <a href="/" class="btn-primary">Go to Homepage</a>
+                <a href="/blogs" class="btn-secondary">View All Blogs</a>
+            </div>
+        </div>
+    </div>
+
+    <%- include("./partials/footer.ejs") %>
+
+</body>
+
+</html>
